@@ -1647,7 +1647,7 @@ checksum = "86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2"
 [[package]]
 name = "uarch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-arch",
  "uarch-core",
@@ -1659,7 +1659,7 @@ dependencies = [
 [[package]]
 name = "uarch-arch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-core",
  "uarch-tiers",
@@ -1668,7 +1668,7 @@ dependencies = [
 [[package]]
 name = "uarch-core"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "thiserror",
 ]
@@ -1676,7 +1676,7 @@ dependencies = [
 [[package]]
 name = "uarch-detect"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "thiserror",
  "uarch-arch",
@@ -1686,7 +1686,7 @@ dependencies = [
 [[package]]
 name = "uarch-macros"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1697,7 +1697,7 @@ dependencies = [
 [[package]]
 name = "uarch-tiers"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#abbc95823d293272763399080a5552b4382d2707"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 
 [[package]]
 name = "unicode-ident"
